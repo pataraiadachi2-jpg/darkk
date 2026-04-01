@@ -1,0 +1,69 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #0b0f2a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  max-width: 1000px;
+  width: 90%;
+  border-radius: 10px;
+}
+
+.pirveli {
+  background-color: #1b1f3a;
+  padding: 50px;
+  flex: 1;
+  color: #e3dbdb;
+  justify-content: space-between;
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+}
+
+.pirveli h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.pirveli h2 span {
+  color: #974bde;
+}
+
+.pirveli p {
+  color: #aea4a4;
+  font-size: 14px;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+.dachi {
+  display: flex;
+  gap: 40px;
+}
+
+.dachi h2 {
+  font-size: 20px;
+}
+
+.dachi p {
+  font-size: 11px;
+  color: #837e7e;
+}
+
+.meore img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
